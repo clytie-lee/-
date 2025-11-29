@@ -1,0 +1,1161 @@
+{
+  "nodes": [
+    {
+      "id": "D",
+      "label": "松材线虫病",
+      "group": null
+    },
+    {
+      "id": "P",
+      "label": "病原：松材线虫 Bursaphelenchus xylophilus",
+      "group": null
+    },
+    {
+      "id": "V",
+      "label": "媒介：天牛属 Monochamus spp. （如松墨天牛）",
+      "group": null
+    },
+    {
+      "id": "H",
+      "label": "宿主：松属树种 马尾松/黑松/油松等",
+      "group": null
+    },
+    {
+      "id": "W",
+      "label": "带虫木材/包装材/苗木调运",
+      "group": null
+    },
+    {
+      "id": "S",
+      "label": "枯死木/伐桩资源",
+      "group": null
+    },
+    {
+      "id": "C",
+      "label": "气候胁迫 高温/干旱",
+      "group": null
+    },
+    {
+      "id": "A1",
+      "label": "接种：成虫取食新梢/产卵→伤口",
+      "group": "传播与病程"
+    },
+    {
+      "id": "A2",
+      "label": "扩散：线虫在树脂道/导管中繁殖",
+      "group": "传播与病程"
+    },
+    {
+      "id": "A3",
+      "label": "功能受损：导管栓塞/蒸腾失衡",
+      "group": "传播与病程"
+    },
+    {
+      "id": "A4",
+      "label": "症状：针叶失绿→红褐→萎蔫",
+      "group": "传播与病程"
+    },
+    {
+      "id": "A5",
+      "label": "结局：数周–数月内整株死亡",
+      "group": "传播与病程"
+    },
+    {
+      "id": "L1",
+      "label": "幼虫在病死木中取食/发育",
+      "group": "向量循环"
+    },
+    {
+      "id": "L2",
+      "label": "成虫羽化携带线虫",
+      "group": "向量循环"
+    },
+    {
+      "id": "Q",
+      "label": "检疫监管：调运许可/查验",
+      "group": "综合防控"
+    },
+    {
+      "id": "R",
+      "label": "卫生伐/清理枯死木 去皮/粉碎/焚烧",
+      "group": "综合防控"
+    },
+    {
+      "id": "T",
+      "label": "木材处置：热处理/熏蒸",
+      "group": "综合防控"
+    },
+    {
+      "id": "F",
+      "label": "诱捕成虫：信息素/诱捕器",
+      "group": "综合防控"
+    },
+    {
+      "id": "M",
+      "label": "药剂注干/树体防护",
+      "group": "综合防控"
+    },
+    {
+      "id": "G",
+      "label": "选择抗性或替代树种",
+      "group": "综合防控"
+    },
+    {
+      "id": "Y",
+      "label": "监测预警：诱捕+样品检测",
+      "group": "综合防控"
+    },
+    {
+      "id": "R1",
+      "label": "疫木就地焚烧",
+      "group": "综合防控"
+    },
+    {
+      "id": "R2",
+      "label": "疫木深埋处理",
+      "group": "综合防控"
+    },
+    {
+      "id": "R3",
+      "label": "机械粉碎+覆盖",
+      "group": "综合防控"
+    },
+    {
+      "id": "T1",
+      "label": "热处理：56℃ 30 min 以上",
+      "group": "综合防控"
+    },
+    {
+      "id": "T2",
+      "label": "熏蒸：溴甲烷等药剂",
+      "group": "综合防控"
+    },
+    {
+      "id": "F1",
+      "label": "性信息素诱捕器",
+      "group": "综合防控"
+    },
+    {
+      "id": "F2",
+      "label": "植物挥发物复合诱剂",
+      "group": "综合防控"
+    },
+    {
+      "id": "M1",
+      "label": "高价值行道树注干保护",
+      "group": "综合防控"
+    },
+    {
+      "id": "M2",
+      "label": "树干保护剂/涂干处理",
+      "group": "综合防控"
+    },
+    {
+      "id": "G1",
+      "label": "选用抗病品种/抗性家系",
+      "group": "综合防控"
+    },
+    {
+      "id": "G2",
+      "label": "营造针阔混交林",
+      "group": "综合防控"
+    },
+    {
+      "id": "G3",
+      "label": "降低郁闭度/合理密度",
+      "group": "综合防控"
+    },
+    {
+      "id": "B1",
+      "label": "生物防治：天敌寄生蜂",
+      "group": "综合防控"
+    },
+    {
+      "id": "B2",
+      "label": "生物防治：昆虫病原真菌",
+      "group": "综合防控"
+    },
+    {
+      "id": "HS1",
+      "label": "马尾松",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS2",
+      "label": "黑松",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS3",
+      "label": "赤松",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS4",
+      "label": "湿地松",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS5",
+      "label": "火炬松",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS6",
+      "label": "其他松属树种",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS7",
+      "label": "高感寄主",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS8",
+      "label": "中感寄主",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS9",
+      "label": "低感寄主",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS10",
+      "label": "树势衰弱/受伤树",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS11",
+      "label": "速生纯林/单一树种",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "HS12",
+      "label": "混交林/异龄林",
+      "group": "宿主与易感性"
+    },
+    {
+      "id": "V1",
+      "label": "松墨天牛 Monochamus alternatus",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V2",
+      "label": "松褐天牛 Monochamus saltuarius",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V3",
+      "label": "其他 Monochamus spp.",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V4",
+      "label": "卵期：刻槽内产卵",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V5",
+      "label": "幼虫蛀食边材/形成虫道",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V6",
+      "label": "蛹室在木质部形成",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V7",
+      "label": "成虫羽化期",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V8",
+      "label": "取食健康枝梢",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V9",
+      "label": "产卵刻槽造成伤口",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V10",
+      "label": "越冬场所：病死木/伐桩",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "V11",
+      "label": "羽化高峰：春夏季节",
+      "group": "媒介及生活史"
+    },
+    {
+      "id": "C1",
+      "label": "高温年份",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "C2",
+      "label": "持续干旱",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "C3",
+      "label": "低海拔/丘陵区",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "C4",
+      "label": "疏松沙质土壤",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "C5",
+      "label": "立地贫瘠/水分供应差",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "C6",
+      "label": "郁闭度过大",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "C7",
+      "label": "林分过密",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "C8",
+      "label": "风灾/冰雪灾后林分",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "C9",
+      "label": "人类干扰强度高",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "C10",
+      "label": "城市热岛效应",
+      "group": "环境与立地因子"
+    },
+    {
+      "id": "E1",
+      "label": "侵入部位：树脂道/导管",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "E2",
+      "label": "树脂道堵塞",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "E3",
+      "label": "树脂分泌减少",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "E4",
+      "label": "导管栓塞",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "E5",
+      "label": "水分运输受阻",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "E6",
+      "label": "光合作用下降",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "E7",
+      "label": "持续水分亏缺",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "SY1",
+      "label": "早期：针叶失绿/光泽变暗",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "SY2",
+      "label": "中期：针叶由绿变黄→红褐",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "SY3",
+      "label": "中期：树冠明显萎蔫下垂",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "SY4",
+      "label": "晚期：整株红褐/树皮干缩",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "SY5",
+      "label": "晚期：材质干脆/易折断",
+      "group": "病理与症状分期"
+    },
+    {
+      "id": "TR1",
+      "label": "自然传播：媒介天牛飞行",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR2",
+      "label": "飞行距离：数百米–数公里",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR3",
+      "label": "林分连通性高",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR4",
+      "label": "形成相邻疫点",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR5",
+      "label": "人为传播：木材调运",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR6",
+      "label": "人为传播：包装木材国际贸易",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR7",
+      "label": "人为传播：苗木/绿化树移栽",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR8",
+      "label": "加工企业废弃物处理不当",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR9",
+      "label": "新疫点：口岸/物流节点",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR10",
+      "label": "新疫点：城市绿化带",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR11",
+      "label": "疫点",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR12",
+      "label": "疫区",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "TR13",
+      "label": "疫区缓冲带",
+      "group": "传播路径细化"
+    },
+    {
+      "id": "J1",
+      "label": "解剖检测：显微镜分离线虫",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "J2",
+      "label": "PCR 分子检测",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "J3",
+      "label": "LAMP 现场快速检测",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "J4",
+      "label": "诱捕器布设监测网络",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "J5",
+      "label": "疫情普查/疫区调查",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "J6",
+      "label": "检疫封锁线",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "J7",
+      "label": "检疫检查站/卡口",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "J8",
+      "label": "调运监管与来源台账",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "J9",
+      "label": "重大疫情应急预案启动",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "J10",
+      "label": "部门联防联控机制",
+      "group": "监测与检疫"
+    },
+    {
+      "id": "Evt1",
+      "label": "某年份疫情暴发事件",
+      "group": "疫情时空信息"
+    },
+    {
+      "id": "Evt2",
+      "label": "受害面积增加",
+      "group": "疫情时空信息"
+    },
+    {
+      "id": "Evt3",
+      "label": "新疫点数量上升",
+      "group": "疫情时空信息"
+    },
+    {
+      "id": "Evt4",
+      "label": "重点防控区域划定",
+      "group": "疫情时空信息"
+    },
+    {
+      "id": "Evt5",
+      "label": "高风险县/市名录",
+      "group": "疫情时空信息"
+    }
+  ],
+  "edges": [
+    {
+      "source": "P",
+      "target": "D",
+      "relation": "致病因子"
+    },
+    {
+      "source": "H",
+      "target": "D",
+      "relation": "发病"
+    },
+    {
+      "source": "P",
+      "target": "H",
+      "relation": "侵染/增殖"
+    },
+    {
+      "source": "V",
+      "target": "H",
+      "relation": "取食时接种"
+    },
+    {
+      "source": "V",
+      "target": "V1",
+      "relation": "流程"
+    },
+    {
+      "source": "V",
+      "target": "V2",
+      "relation": "流程"
+    },
+    {
+      "source": "V",
+      "target": "V3",
+      "relation": "流程"
+    },
+    {
+      "source": "V1",
+      "target": "D",
+      "relation": "携带线虫"
+    },
+    {
+      "source": "V2",
+      "target": "D",
+      "relation": "携带线虫"
+    },
+    {
+      "source": "V1",
+      "target": "V4",
+      "relation": "流程"
+    },
+    {
+      "source": "V4",
+      "target": "V5",
+      "relation": "流程"
+    },
+    {
+      "source": "V5",
+      "target": "V6",
+      "relation": "流程"
+    },
+    {
+      "source": "V6",
+      "target": "V7",
+      "relation": "流程"
+    },
+    {
+      "source": "V2",
+      "target": "V4",
+      "relation": "流程"
+    },
+    {
+      "source": "V7",
+      "target": "V8",
+      "relation": "流程"
+    },
+    {
+      "source": "V8",
+      "target": "A1",
+      "relation": "流程"
+    },
+    {
+      "source": "V8",
+      "target": "A1",
+      "relation": "取食新梢造成伤口"
+    },
+    {
+      "source": "V9",
+      "target": "A1",
+      "relation": "产卵刻槽造成伤口"
+    },
+    {
+      "source": "V10",
+      "target": "L1",
+      "relation": "提供越冬场所"
+    },
+    {
+      "source": "V11",
+      "target": "V7",
+      "relation": "指示"
+    },
+    {
+      "source": "H",
+      "target": "HS1",
+      "relation": "包含"
+    },
+    {
+      "source": "H",
+      "target": "HS2",
+      "relation": "包含"
+    },
+    {
+      "source": "H",
+      "target": "HS3",
+      "relation": "包含"
+    },
+    {
+      "source": "H",
+      "target": "HS4",
+      "relation": "包含"
+    },
+    {
+      "source": "H",
+      "target": "HS5",
+      "relation": "包含"
+    },
+    {
+      "source": "H",
+      "target": "HS6",
+      "relation": "包含"
+    },
+    {
+      "source": "HS1",
+      "target": "HS7",
+      "relation": "流程"
+    },
+    {
+      "source": "HS2",
+      "target": "HS7",
+      "relation": "流程"
+    },
+    {
+      "source": "HS3",
+      "target": "HS7",
+      "relation": "流程"
+    },
+    {
+      "source": "HS4",
+      "target": "HS8",
+      "relation": "流程"
+    },
+    {
+      "source": "HS5",
+      "target": "HS8",
+      "relation": "流程"
+    },
+    {
+      "source": "HS6",
+      "target": "HS9",
+      "relation": "流程"
+    },
+    {
+      "source": "HS10",
+      "target": "HS7",
+      "relation": "树势差"
+    },
+    {
+      "source": "HS11",
+      "target": "HS7",
+      "relation": "易形成"
+    },
+    {
+      "source": "HS12",
+      "target": "HS8",
+      "relation": "相对降低风险"
+    },
+    {
+      "source": "P",
+      "target": "E1",
+      "relation": "流程"
+    },
+    {
+      "source": "E1",
+      "target": "E2",
+      "relation": "流程"
+    },
+    {
+      "source": "E2",
+      "target": "E3",
+      "relation": "流程"
+    },
+    {
+      "source": "E3",
+      "target": "E4",
+      "relation": "流程"
+    },
+    {
+      "source": "E4",
+      "target": "E5",
+      "relation": "流程"
+    },
+    {
+      "source": "E5",
+      "target": "E7",
+      "relation": "流程"
+    },
+    {
+      "source": "E5",
+      "target": "E6",
+      "relation": "流程"
+    },
+    {
+      "source": "E7",
+      "target": "SY2",
+      "relation": "流程"
+    },
+    {
+      "source": "A2",
+      "target": "E2",
+      "relation": "关联"
+    },
+    {
+      "source": "A3",
+      "target": "E4",
+      "relation": "关联"
+    },
+    {
+      "source": "A4",
+      "target": "SY1",
+      "relation": "关联"
+    },
+    {
+      "source": "A4",
+      "target": "SY2",
+      "relation": "关联"
+    },
+    {
+      "source": "A4",
+      "target": "SY3",
+      "relation": "关联"
+    },
+    {
+      "source": "A5",
+      "target": "SY4",
+      "relation": "关联"
+    },
+    {
+      "source": "A5",
+      "target": "SY5",
+      "relation": "关联"
+    },
+    {
+      "source": "A1",
+      "target": "A2",
+      "relation": "流程"
+    },
+    {
+      "source": "A2",
+      "target": "A3",
+      "relation": "流程"
+    },
+    {
+      "source": "A3",
+      "target": "A4",
+      "relation": "流程"
+    },
+    {
+      "source": "A4",
+      "target": "A5",
+      "relation": "流程"
+    },
+    {
+      "source": "C",
+      "target": "A2",
+      "relation": "加速进展"
+    },
+    {
+      "source": "H",
+      "target": "S",
+      "relation": "死亡后形成"
+    },
+    {
+      "source": "C1",
+      "target": "A2",
+      "relation": "流程"
+    },
+    {
+      "source": "C2",
+      "target": "A2",
+      "relation": "流程"
+    },
+    {
+      "source": "C3",
+      "target": "HS7",
+      "relation": "流程"
+    },
+    {
+      "source": "C4",
+      "target": "HS7",
+      "relation": "流程"
+    },
+    {
+      "source": "C5",
+      "target": "HS10",
+      "relation": "流程"
+    },
+    {
+      "source": "C6",
+      "target": "HS11",
+      "relation": "流程"
+    },
+    {
+      "source": "C7",
+      "target": "HS11",
+      "relation": "流程"
+    },
+    {
+      "source": "C8",
+      "target": "HS10",
+      "relation": "流程"
+    },
+    {
+      "source": "C9",
+      "target": "W",
+      "relation": "流程"
+    },
+    {
+      "source": "C10",
+      "target": "HS10",
+      "relation": "流程"
+    },
+    {
+      "source": "S",
+      "target": "V",
+      "relation": "提供繁殖基质"
+    },
+    {
+      "source": "V",
+      "target": "L1",
+      "relation": "在枯死木内繁殖"
+    },
+    {
+      "source": "V",
+      "target": "A1",
+      "relation": "流程"
+    },
+    {
+      "source": "W",
+      "target": "V",
+      "relation": "跨区域传播"
+    },
+    {
+      "source": "W",
+      "target": "H",
+      "relation": "形成远距离疫点"
+    },
+    {
+      "source": "W",
+      "target": "TR5",
+      "relation": "流程"
+    },
+    {
+      "source": "W",
+      "target": "TR6",
+      "relation": "流程"
+    },
+    {
+      "source": "W",
+      "target": "TR7",
+      "relation": "流程"
+    },
+    {
+      "source": "TR5",
+      "target": "TR11",
+      "relation": "流程"
+    },
+    {
+      "source": "TR6",
+      "target": "TR9",
+      "relation": "流程"
+    },
+    {
+      "source": "TR7",
+      "target": "TR10",
+      "relation": "流程"
+    },
+    {
+      "source": "TR1",
+      "target": "TR2",
+      "relation": "流程"
+    },
+    {
+      "source": "TR2",
+      "target": "TR4",
+      "relation": "流程"
+    },
+    {
+      "source": "TR1",
+      "target": "TR3",
+      "relation": "流程"
+    },
+    {
+      "source": "TR4",
+      "target": "TR11",
+      "relation": "流程"
+    },
+    {
+      "source": "TR11",
+      "target": "TR12",
+      "relation": "流程"
+    },
+    {
+      "source": "TR12",
+      "target": "TR13",
+      "relation": "流程"
+    },
+    {
+      "source": "Q",
+      "target": "W",
+      "relation": "限制"
+    },
+    {
+      "source": "R",
+      "target": "S",
+      "relation": "削减繁殖源"
+    },
+    {
+      "source": "T",
+      "target": "W",
+      "relation": "杀灭虫/线虫"
+    },
+    {
+      "source": "F",
+      "target": "V",
+      "relation": "降低"
+    },
+    {
+      "source": "M",
+      "target": "H",
+      "relation": "减轻危害"
+    },
+    {
+      "source": "G",
+      "target": "H",
+      "relation": "降低易感性"
+    },
+    {
+      "source": "Y",
+      "target": "D",
+      "relation": "早发现/早处置"
+    },
+    {
+      "source": "R1",
+      "target": "S",
+      "relation": "流程"
+    },
+    {
+      "source": "R2",
+      "target": "S",
+      "relation": "流程"
+    },
+    {
+      "source": "R3",
+      "target": "S",
+      "relation": "流程"
+    },
+    {
+      "source": "R1",
+      "target": "TR11",
+      "relation": "消除疫木"
+    },
+    {
+      "source": "T1",
+      "target": "T",
+      "relation": "流程"
+    },
+    {
+      "source": "T2",
+      "target": "T",
+      "relation": "流程"
+    },
+    {
+      "source": "F1",
+      "target": "F",
+      "relation": "流程"
+    },
+    {
+      "source": "F2",
+      "target": "F",
+      "relation": "流程"
+    },
+    {
+      "source": "M1",
+      "target": "M",
+      "relation": "流程"
+    },
+    {
+      "source": "M2",
+      "target": "M",
+      "relation": "流程"
+    },
+    {
+      "source": "G1",
+      "target": "G",
+      "relation": "流程"
+    },
+    {
+      "source": "G2",
+      "target": "G3",
+      "relation": "流程"
+    },
+    {
+      "source": "G2",
+      "target": "HS12",
+      "relation": "流程"
+    },
+    {
+      "source": "G3",
+      "target": "C6",
+      "relation": "流程"
+    },
+    {
+      "source": "B1",
+      "target": "V",
+      "relation": "控制媒介种群"
+    },
+    {
+      "source": "B2",
+      "target": "V",
+      "relation": "控制媒介种群"
+    },
+    {
+      "source": "Y",
+      "target": "J4",
+      "relation": "流程"
+    },
+    {
+      "source": "Y",
+      "target": "J1",
+      "relation": "流程"
+    },
+    {
+      "source": "Y",
+      "target": "J2",
+      "relation": "流程"
+    },
+    {
+      "source": "Y",
+      "target": "J3",
+      "relation": "流程"
+    },
+    {
+      "source": "Q",
+      "target": "J7",
+      "relation": "流程"
+    },
+    {
+      "source": "Q",
+      "target": "J8",
+      "relation": "流程"
+    },
+    {
+      "source": "J6",
+      "target": "TR13",
+      "relation": "流程"
+    },
+    {
+      "source": "J7",
+      "target": "W",
+      "relation": "拦截带虫运输入境/入省"
+    },
+    {
+      "source": "J5",
+      "target": "TR11",
+      "relation": "识别"
+    },
+    {
+      "source": "J9",
+      "target": "D",
+      "relation": "针对重大疫情"
+    },
+    {
+      "source": "J10",
+      "target": "D",
+      "relation": "协同处置"
+    },
+    {
+      "source": "D",
+      "target": "Evt1",
+      "relation": "流程"
+    },
+    {
+      "source": "Evt1",
+      "target": "Evt2",
+      "relation": "流程"
+    },
+    {
+      "source": "Evt1",
+      "target": "Evt3",
+      "relation": "流程"
+    },
+    {
+      "source": "Evt2",
+      "target": "Evt4",
+      "relation": "流程"
+    },
+    {
+      "source": "Evt3",
+      "target": "Evt4",
+      "relation": "流程"
+    },
+    {
+      "source": "Evt4",
+      "target": "Evt5",
+      "relation": "流程"
+    }
+  ]
+}
